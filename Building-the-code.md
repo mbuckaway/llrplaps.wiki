@@ -15,8 +15,8 @@ On Mac OSX, QT must be installed into /Applications/QT. On Windows, QT must be i
 ## Directory layout
 
 The top level directory is where the main repo is checked out. Required libraries are added under the thirdparty directory:
-top
-top->src - main code code
-top->thirdparty - llrptoolkit, etc.
+*top
+*top->src - main code code
+*top->thirdparty - llrptoolkit, etc.
 
 On Windows, additionally, the libXML and libXSD libraries are check out and built in the thirdparty directory
