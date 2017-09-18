@@ -1,0 +1,3 @@
+# Introduction
+
+The llrplaps project is one to replace the laps system in use at the Forest City Velodrome in London, ON. Based in  RFID chips and readers, riders affix a chip to their bike, and the system tracks the speed and number of laps their rider. Previously, the MyLaps system was in use, but it was prohibitively expensive to maintain and the chips ended up costing $200ea. The new system has chips that cost $5. While are thankful to the author of the current laps system, it has proven to be unreliable. This project aims to replace the system with a custom coded application that simulates the MyLaps interface, and extend it to our needs. First and foremost, it must be easy to use and it my be maintainable by novice users.
