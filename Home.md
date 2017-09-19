@@ -8,7 +8,7 @@ The code is based on a cross platform design using the QT framework and is inten
 
 On Mac OSX and Linux the recommended development environment is CLion by Jetbrains and on Windows, Visual Studio 2017 is recommended. Both has CMake support.
 
-To interface to the Impinj RFID reader, a modified version of LLRP Toolkit is used. Initially, only Imjinj readers and any others supporting the LLRP protocol will be supported. Addition protocols will be added as required. The LLRP toolkit required the libXML and libXSD libraries. On Mac and Linux, the XML and XSD libraries used are the ones contained on the system. On Windows, they are compiler separately.
+To interface to the Impinj RFID reader, a modified version of LLRP Toolkit is used. Initially, only Imjinj readers and any others supporting the LLRP protocol will be supported. Addition protocols will be added as required. The LLRP toolkit required the libXML and libXSD libraries. On Mac and Linux, the XML and XSD libraries used are the ones contained on the system. On Windows, they are compiled separately.
 
 ## About the Project
 
