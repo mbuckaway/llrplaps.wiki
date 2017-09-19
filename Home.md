@@ -10,4 +10,7 @@ On Mac OSX and Linux the recommended development environment is CLion by Jetbrai
 
 To interface to the Impinj RFID reader, a modified version of LLRP Toolkit is used. Initially, only Imjinj readers and any others supporting the LLRP protocol will be supported. Addition protocols will be added as required. The LLRP toolkit required the libXML and libXSD libraries. On Mac and Linux, the XML and XSD libraries used are the ones contained on the system. On Windows, they are compiler separately.
 
+## About the Project
+
 [[Building the code]]
+[[Coding Standards]]
