@@ -53,8 +53,8 @@ On Windows, an additional option is required to build from the command line:
 Optionally, on Mac/Linux, point CLion to git clone directory, and CLion will run cmake. You can then build the code from CLion.
 
 To build the code for Visual Studio, run the following:
-* MSVS 2015: cmake -G "Visual Studio 14 2015 x64" 
-* MSVS 2017: cmake -G "Visual Studio 14 2017 x64"
+* MSVS 2015: cmake -G "Visual Studio 14 2015" 
+* MSVS 2017: cmake -G "Visual Studio 14 2017"
 
-32bit mode is not supported. Open the llrplaps.sln solution with Visual Studio, and compile.
+Open the llrplaps.sln solution with Visual Studio, and compile. 32bit mode is not supported. 
  
