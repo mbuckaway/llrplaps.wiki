@@ -10,7 +10,20 @@ On Mac OSX and Linux the recommended development environment is CLion by Jetbrai
 
 To interface to the Impinj RFID reader, a modified version of LLRP Toolkit is used. Initially, only Imjinj readers and any others supporting the LLRP protocol will be supported. Addition protocols will be added as required. The LLRP toolkit required the libXML and libXSD libraries. On Mac and Linux, the XML and XSD libraries used are the ones contained on the system. On Windows, they are compiled separately.
 
-## About the Project
+## Project Feature Set
+
+Some of the features of the application will be:
+* a monithical GUI application that a normal user can start and stop the application without special privileges * * connect to a local or remote MYSQL database and optionally support SQLite in the future.
+* be able to manage a database of users including contact information, RFID chips, emergency contact information
+* have the ability to "burn" a RFID chip from the application using a separate reader
+* connect to a multi-port Impinj reader to read laps (ports on the reader to be selectable)
+* be able to hold session time information with the ability to assign multiple sessions per day and support for recurring sessions
+* be able to hold historical data for riders by session, by day, by month, and by year
+* be able to email session stats to a user at the end of a session
+* be able to upload a HTML page to a remote server with session stat information for all users in the session at the end of a session
+* keep track of track records such as fastest lap, most laps, etc..
+* be able to determine speed of the riders on the black and blue lines separately based in RFID reader antenna port and display it on a separate monitor or device (experimental - may not be possible)
+* future support for iOS and Andriod apps for connecting to the database for stats.
 
 * [[Building the code]]
 * [[Coding Standards]]
