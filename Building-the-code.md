@@ -23,15 +23,15 @@ The top level directory is where the main repo is checked out. Required librarie
 
 Setup a spot for development and use your favour git tool to clone the llrplaps repo:
 
-mkdir src
-cd src
-git clone http://github.com/mbuckaway/llrplaps
+*  mkdir src
+*  cd src
+*  git clone http://github.com/mbuckaway/llrplaps
 
 ## Build Thirdparty
 
 Two scripts are provided to deal with building the LLRPToolKit and it's dependancies (if any).
 
-On Mac/Linux, run "bash build3rdparty.sh
-On Windows, run "build3rdparty.cmd"
+* On Mac/Linux, run "bash build3rdparty.sh
+* On Windows, run "build3rdparty.cmd"
 
 These script will clone the required repos under the thirdparty directory and build each dependancy.
