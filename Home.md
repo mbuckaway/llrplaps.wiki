@@ -13,7 +13,8 @@ To interface to the Impinj RFID reader, a modified version of LLRP Toolkit is us
 ## Project Feature Set
 
 Some of the features of the application will be:
-* a monithical GUI application that a normal user can start and stop the application without special privileges * * connect to a local or remote MYSQL database and optionally support SQLite in the future.
+* a monithical GUI application that a normal user can start and stop the application without special privileges
+* connect to a local or remote MYSQL database and optionally support SQLite in the future.
 * be able to manage a database of users including contact information, RFID chips, emergency contact information
 * have the ability to "burn" a RFID chip from the application using a separate reader
 * connect to a multi-port Impinj reader to read laps (ports on the reader to be selectable)
