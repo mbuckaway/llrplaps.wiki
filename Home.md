@@ -12,5 +12,5 @@ To interface to the Impinj RFID reader, a modified version of LLRP Toolkit is us
 
 ## About the Project
 
-[[Building the code]]
-[[Coding Standards]]
+* [[Building the code]]
+* [[Coding Standards]]
