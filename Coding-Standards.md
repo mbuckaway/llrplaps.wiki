@@ -1,6 +1,7 @@
 The llrplaps project is designed to be a well written and well behaved application. To this end, we'd like to institute a few rules for working on the code:
 
 * All classes are defined in a header file and a separate class file is use for implementation
+* Unless required for performance, inline method shall be no longer than three lines. Longer methods shall be defined in the class implementation and not definition.
 * All classes must be in a namespace and never appear in the root namespace unless absolutely necessary. The selected top level namespace is LLRPLaps.
 * While these is a QT application, use of std lib methods, templates, and classes is preferred over QT classes
 * Classes shall only derive from QObject when QT functionality is required
