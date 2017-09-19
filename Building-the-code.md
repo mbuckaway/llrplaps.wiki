@@ -35,3 +35,26 @@ Two scripts are provided to deal with building the LLRPToolKit and it's dependan
 * On Windows, run "build3rdparty.cmd"
 
 These script will clone the required repos under the thirdparty directory and build each dependancy.
+
+## Building the code
+
+From the top level llrplaps directory, run the following commands:
+* mkdir build
+* cd build
+* cmake ..
+* make
+
+On Windows, an additional option is required to build from the command line:
+* mkdir build
+* cd build
+* cmake -G "NMake Makefiles" ..
+* nmake
+
+Optionally, on Mac/Linux, point CLion to git clone directory, and CLion will run cmake. You can then build the code from CLion.
+
+To build the code for Visual Studio, run the following:
+* MSVS 2015: cmake -G "Visual Studio 14 2015 x64" 
+* MSVS 2017: cmake -G "Visual Studio 14 2017 x64"
+
+32bit mode is not supported. Open the llrplaps.sln solution with Visual Studio, and compile.
+ 
