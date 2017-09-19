@@ -25,5 +25,7 @@ Some of the features of the application will be:
 * be able to determine speed of the riders on the black and blue lines separately based in RFID reader antenna port and display it on a separate monitor or device (experimental - may not be possible)
 * future support for iOS and Andriod apps for connecting to the database for stats.
 
+## Menu
+
 * [[Building the code]]
 * [[Coding Standards]]
