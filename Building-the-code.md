@@ -43,7 +43,7 @@ Two scripts are provided to deal with building the LLRPToolKit and it's dependan
 * On Mac/Linux, run "bash build3rdparty.sh
 * On Windows, run "build3rdparty.cmd"
 
-These script will clone the required repos under the thirdparty directory and build each dependancy.
+These script will clone the required repos under the thirdparty directory and build each dependancy. These scripts do not do any error checking, so any failures in building the libXSLT or libXLM libraries must be resolved before the LLRPToolkit will build.
 
 ## Building the code
 
