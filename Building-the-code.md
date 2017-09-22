@@ -2,6 +2,13 @@
 
 ## Required Applications
 
+Operating systems supported:
+* Windows 10
+* Mac OSX 10.11 or better
+* Any recent Linux (Ubuntu preferred)
+
+Please note the make target platform for the project is Windows, so all development work must work and run on Windows.
+
 Building the code requires the following software to be installed:
 * CMake (http://cmake.org)
 * QT library (http://www.qt.io) (open source edition)
